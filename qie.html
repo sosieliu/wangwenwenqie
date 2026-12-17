@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>切诊辨鲜｜古法治鲜科普</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft Yahei", SimSun, sans-serif;
+        }
+        :root {
+            --main-green:#4A7C59;
+            --rice-white:#F8F5EF;
+            --tea-brown:#8C7864;
+            --light-orange:#F2A968;
+            --text:#333;
+        }
+        body {
+            background-color: var(--rice-white);
+            color: var(--text);
+            line-height: 1.7;
+        }
+        .nav-wrap {
+            width:100%;
+            background:#fff;
+            box-shadow:0 2px 8px rgba(0,0,0,0.08);
+            z-index:999;
+            transition:all 0.3s;
+        }
+        .nav-wrap.fixed-top {
+            position:fixed;
+            top:0;
+        }
+        .nav-container {
+            max-width:1200px;
+            margin:0 auto;
+            display:flex;
+            justify-content:center;
+            gap:2rem;
+            padding:1rem;
+        }
+        .nav-container a {
+            text-decoration:none;
+            color:var(--tea-brown);
+            font-size:16px;
+            padding:4px 8px;
+            border-radius:4px;
+            transition:0.3s;
+        }
+        .nav-container a:hover,.nav-container a.active {
+            background-color:var(--main-green);
+            color:#fff;
+        }
+        .page-title-area {
+            padding:3rem 1rem;
+            text-align:center;
+            background:#fff;
+        }
+        .page-title-area h1 {
+            color:var(--main-green);
+            margin-bottom:0.8rem;
+        }
+        .container {
+            max-width:1200px;
+            margin: 2.5rem auto;
+            padding:0 1rem;
+        }
+        .block-box {
+            background:#fff;
+            padding:2rem;
+            border-radius:12px;
+            margin-bottom:2rem;
+            box-shadow:0 2px 10px rgba(0,0,0,0.05);
+        }
+        .switch-btn-group button {
+            padding:7px 14px;
+            border:none;
+            border-radius:6px;
+            background:var(--main-green);
+            color:white;
+            cursor:pointer;
+            margin-right:8px;
+        }
+        .img-wrap {
+            margin:1rem 0;
+        }
+        .img-wrap img {
+            max-width:420px;
+            width:100%;
+            border-radius:8px;
+        }
+        .key-slogan {
+            padding:12px 14px;
+            border-radius:8px;
+            transition:0.3s;
+            font-weight:bold;
+        }
+        .key-slogan:hover {
+            background-color:#e8f3eb;
+        }
+        footer {
+            background-color:#333;
+            color:#ddd;
+            text-align:center;
+            padding:2rem 1rem;
+            margin-top:4rem;
+            font-size:14px;
+        }
+        @media(max-width:768px){
+            .nav-container {
+                gap:0.5rem;
+                flex-wrap:wrap;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="nav-wrap" id="nav">
+        <div class="nav-container">
+            <a href="index.html">首页</a>
+            <a href="wang.html">望诊辨鲜</a>
+            <a href="wen.html">闻诊辨鲜</a>
+            <a href="wen2.html">问诊科普</a>
+            <a href="qie.html" class="active">切诊辨鲜</a>
+            <a href="about.html">关于我们</a>
+        </div>
+    </div>
+
+    <div class="page-title-area">
+        <h1>切诊辨鲜｜触其感，定新鲜</h1>
+        <p>中医切诊：触摸质感、按压弹性、掂量重量，排查外表完好但内部失水空心变质的食材【信源：食品科学教材】</p>
+    </div>
+
+    <div class="container">
+        <div class="block-box">
+            <h3>①软质水果｜桃子、李子、柑橘橙子</h3>
+            <div class="switch-btn-group">
+                <button class="fruit-q-fresh">新鲜状态</button>
+                <button class="fruit-q-bad">不新鲜/过熟状态</button>
+            </div>
+            <div class="img-wrap">
+                <img id="qfruitImg" src="https://picsum.photos/id/103/550/320">
+            </div>
+            <div id="qfruitText">
+                <p><strong>新鲜：</strong>手感紧实，按压有回弹，拿在手里沉甸甸，水分充足【信源：农业农村部门资料】</p>
+            </div>
+        </div>
+
+        <div class="block-box">
+            <h3>②根茎蔬菜｜土豆、莲藕、红薯</h3>
+            <div class="switch-btn-group">
+                <button class="root-fresh">新鲜状态</button>
+                <button class="root-bad">不新鲜状态</button>
+            </div>
+            <div class="img-wrap">
+                <img id="rootImg" src="https://picsum.photos/id/106/550/320">
+            </div>
+            <div id="rootText">
+                <p><strong>新鲜：</strong>质地坚硬紧实，分量足，手感干爽【信源：农业农村部门资料】</p>
+            </div>
+        </div>
+
+        <div class="block-box">
+            <h3>③茄果蔬菜｜茄子</h3>
+            <div class="switch-btn-group">
+                <button class="egg-fresh">新鲜状态</button>
+                <button class="egg-bad">不新鲜状态</button>
+            </div>
+            <div class="img-wrap">
+                <img id="eggImg" src="https://picsum.photos/id/107/550/320">
+            </div>
+            <div id="eggText">
+                <p><strong>新鲜：</strong>表皮紧致光滑，按压快速回弹，质地硬朗【信源：农业农村部门资料】</p>
+            </div>
+        </div>
+
+        <div class="block-box">
+            <h3>📝核心判别口诀（鼠标悬浮高亮）</h3>
+            <div class="key-slogan">
+                硬挺有质感、沉甸甸，多为新鲜优质；松软空洞、轻飘飘、发黏，大概率存在失水变质风险。
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>课程作业｜科普资料来源：农业农村部门资料、食品科学教材、权威科普机构</p>
+        <p>© 2026 古法治鲜科普网页 | <a href="index.html" style="color:#88c999">返回首页</a></p>
+    </footer>
+
+    <script>
+        //导航置顶
+        const navDom = document.getElementById("nav");
+        window.addEventListener('scroll',()=>{
+            if(window.scrollY>120){
+                navDom.classList.add('fixed-top');
+            }else{
+                navDom.classList.remove('fixed-top');
+            }
+        })
+
+        //软质水果切换
+        const qfruitImg = document.querySelector('#qfruitImg');
+        const qfruitText = document.querySelector('#qfruitText');
+        document.querySelector('.fruit-q-fresh').addEventListener('click',()=>{
+            qfruitImg.src="https://picsum.photos/id/103/550/320";
+            qfruitText.innerHTML=`<p><strong>新鲜：</strong>手感紧实，按压有回弹，拿在手里沉甸甸，水分充足【信源：农业农村部门资料】</p>`
+        })
+        document.querySelector('.fruit-q-bad').addEventListener('click',()=>{
+            qfruitImg.src="https://picsum.photos/id/1041/550/320";
+            qfruitText.innerHTML=`<p><strong>变质：</strong>表皮松弛，一按就塌发软出水，果实轻飘飘，容易空心失水【信源：食品科学教材】</p>`
+        })
+
+        //根茎蔬菜
+        const rootImg = document.querySelector('#rootImg');
+        const rootText = document.querySelector('#rootText');
+        document.querySelector('.root-fresh').addEventListener('click',()=>{
+            rootImg.src="https://picsum.photos/id/106/550/320";
+            rootText.innerHTML=`<p><strong>新鲜：</strong>质地坚硬紧实，分量足，手感干爽【信源：农业农村部门资料】</p>`
+        })
+        document.querySelector('.root-bad').addEventListener('click',()=>{
+            rootImg.src="https://picsum.photos/id/1049/550/320";
+            rootText.innerHTML=`<p><strong>变质：</strong>质地发软，重量变轻，容易空心；表皮发黏有发霉风险【信源：食品科学教材】</p>`
+        })
+
+        //茄子
+        const eggImg = document.querySelector('#eggImg');
+        const eggText = document.querySelector('#eggText');
+        document.querySelector('.egg-fresh').addEventListener('click',()=>{
+            eggImg.src="https://picsum.photos/id/107/550/320";
+            eggText.innerHTML=`<p><strong>新鲜：</strong>表皮紧致光滑，按压快速回弹，质地硬朗【信源：农业农村部门资料】</p>`
+        })
+        document.querySelector('.egg-bad').addEventListener('click',()=>{
+            eggImg.src="https://picsum.photos/id/1051/550/320";
+            eggText.innerHTML=`<p><strong>变质：</strong>表皮褶皱松弛，按压不回弹，内部软烂空心【信源：食品科学教材】</p>`
+        })
+    </script>
+</body>
+</html>

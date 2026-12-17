@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>古法治鲜｜基于中医望闻问切的果蔬新鲜度科普</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft Yahei", SimSun, sans-serif;
+        }
+        :root {
+            --main-green:#4A7C59;
+            --rice-white:#F8F5EF;
+            --tea-brown:#8C7864;
+            --light-orange:#F2A968;
+            --text:#333;
+        }
+        body {
+            background-color: var(--rice-white);
+            color: var(--text);
+            line-height: 1.7;
+        }
+        /*导航栏*/
+        .nav-wrap {
+            width:100%;
+            background:#fff;
+            box-shadow:0 2px 8px rgba(0,0,0,0.08);
+            z-index:999;
+            transition:all 0.3s;
+        }
+        .nav-wrap.fixed-top {
+            position:fixed;
+            top:0;
+        }
+        .nav-container {
+            max-width:1200px;
+            margin:0 auto;
+            display:flex;
+            justify-content:center;
+            gap:2rem;
+            padding:1rem;
+        }
+        .nav-container a {
+            text-decoration:none;
+            color:var(--tea-brown);
+            font-size:16px;
+            padding:4px 8px;
+            border-radius:4px;
+            transition:0.3s;
+        }
+        .nav-container a:hover,.nav-container a.active {
+            background-color:var(--main-green);
+            color:#fff;
+        }
+        /*banner*/
+        .banner {
+            background:linear-gradient(rgba(74, 124, 89,0.8),rgba(74, 124, 89,0.6)), url("https://picsum.photos/id/1080/1600/500");
+            background-size:cover;
+            background-position:center;
+            color:#fff;
+            text-align:center;
+            padding:6rem 1rem;
+        }
+        .banner h1 {
+            font-size:2.4rem;
+            margin-bottom:1rem;
+        }
+        .banner p {
+            font-size:1.15rem;
+            max-width:700px;
+            margin:0 auto;
+        }
+        .container {
+            max-width:1200px;
+            margin: 3rem auto;
+            padding:0 1rem;
+        }
+        .intro-box {
+            background:#fff;
+            padding:2rem;
+            border-radius:12px;
+            margin-bottom:3rem;
+            box-shadow:0 2px 10px rgba(0,0,0,0.05);
+        }
+        .intro-box h2 {
+            color:var(--main-green);
+            margin-bottom:1rem;
+        }
+        /*四大卡片模块*/
+        .card-wrap {
+            display:grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px,1fr));
+            gap:1.5rem;
+            margin-bottom:4rem;
+        }
+        .card-item {
+            background:#fff;
+            padding:2rem 1.4rem;
+            border-radius:12px;
+            box-shadow:0 2px 8px rgba(0,0,0,0.07);
+            transition:0.3s;
+            cursor:pointer;
+            text-decoration:none;
+            color:inherit;
+        }
+        .card-item:hover {
+            transform:translateY(-8px);
+            box-shadow:0 8px 18px rgba(0,0,0,0.12);
+        }
+        .card-item h3 {
+            color:var(--main-green);
+            margin-bottom:0.6rem;
+            font-size:1.25rem;
+        }
+        /*手风琴 选购误区*/
+        .accordion-wrap h2 {
+            color:var(--main-green);
+            margin-bottom:1.2rem;
+        }
+        .accordion-item {
+            background:#fff;
+            margin-bottom:10px;
+            border-radius:8px;
+            overflow:hidden;
+            box-shadow:0 1px 6px rgba(0,0,0,0.05);
+        }
+        .accordion-title {
+            padding:1rem 1.4rem;
+            background:#fff;
+            cursor:pointer;
+            font-weight:bold;
+            color:var(--tea-brown);
+        }
+        .accordion-content {
+            max-height:0;
+            overflow:hidden;
+            transition:max-height 0.4s ease;
+            padding:0 1.4rem;
+        }
+        .accordion-content-inner {
+            padding-bottom:1rem;
+        }
+        .accordion-item.open .accordion-content {
+            max-height:400px;
+        }
+        footer {
+            background-color:#333;
+            color:#ddd;
+            text-align:center;
+            padding:2rem 1rem;
+            margin-top:4rem;
+            font-size:14px;
+        }
+        /*移动端适配*/
+        @media(max-width:768px){
+            .banner h1 {
+                font-size:1.7rem;
+            }
+            .nav-container {
+                gap:0.6rem;
+                flex-wrap:wrap;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="nav-wrap" id="nav">
+        <div class="nav-container">
+            <a href="index.html" class="active">首页</a>
+            <a href="wang.html">望诊辨鲜</a>
+            <a href="wen.html">闻诊辨鲜</a>
+            <a href="wen2.html">问诊科普</a>
+            <a href="qie.html">切诊辨鲜</a>
+            <a href="about.html">关于我们</a>
+        </div>
+    </div>
+
+    <div class="banner">
+        <h1>古法治鲜，以中医四诊，识果蔬新鲜</h1>
+        <p>传承千年中医智慧，习得独居生活技能，守护大学生三餐健康</p>
+    </div>
+
+    <div class="container">
+        <div class="intro-box">
+            <h2>项目简介</h2>
+            <p>当代大学生脱离家庭照料，自主采购果蔬，但是大部分缺少挑选食材的实操经验。容易买到不新鲜食材，造成食材浪费，甚至影响身体健康。</p>
+            <p>本网站创新性将中医“望闻问切”四诊法跨界应用到果蔬新鲜辨别。面向大学生校园采购、宿舍储存场景，把传统中医智慧转化简单易学的选购辨别储存技巧。兼顾传统文化科普和实用生活技能。</p>
+        </div>
+
+        <div class="card-wrap">
+            <a class="card-item" href="wang.html">
+                <h3>望诊：观其形、辨其色</h3>
+                <p>看外观形态、颜色、叶片状态，肉眼快速识别果蔬新鲜度。</p>
+            </a>
+            <a class="card-item" href="wen.html">
+                <h3>闻诊：嗅其味、知其质</h3>
+                <p>依靠嗅觉分辨果香、异味，识别外表完好内部变质的果蔬。</p>
+            </a>
+            <a class="card-item" href="wen2.html">
+                <h3>问诊：知常识、问信息</h3>
+                <p>向摊主询问食材信息，搭配自查清单，避开选购储存误区。</p>
+            </a>
+            <a class="card-item" href="qie.html">
+                <h3>切诊：触其感、定新鲜</h3>
+                <p>手感、弹性、掂量重量，触摸分辨失水、空心、变质食材。</p>
+            </a>
+        </div>
+
+        <div class="accordion-wrap">
+            <h2>大学生果蔬选购高频误区</h2>
+            <div class="accordion-item">
+                <div class="accordion-title">误区1：颜色越鲜艳果蔬品质越好</div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        外表鲜艳不等于自然成熟，部分催熟果蔬风味营养较差，选购不能只看颜色，要结合气味手感综合判断。【信源：权威科普机构】
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <div class="accordion-title">误区2：带虫眼蔬菜就是无农药纯天然</div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        虫眼只代表遭受虫害，虫咬伤口容易滋生霉菌细菌，更容易腐烂，不能简单等同于无农药。【存疑：民间部分观点认为虫眼等于少农药，但农业科普不支持该逻辑】【信源：食品科学教材】
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <div class="accordion-title">误区3：放进冰箱就可以永久存放不会坏</div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        部分果蔬不适合低温冷藏，会发生冻伤变质；就算冷藏也会持续消耗营养，建议少量多次采购。【信源：食品科学教材】
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>课程作业｜科普资料来源：农业农村部门资料、食品科学教材、权威科普机构</p>
+        <p>© 2026 古法治鲜科普网页 | <a href="index.html" style="color:#88c999">返回首页</a></p>
+    </footer>
+
+    <script>
+        //导航置顶
+        const navDom = document.getElementById("nav");
+        window.addEventListener('scroll',()=>{
+            if(window.scrollY>120){
+                navDom.classList.add('fixed-top');
+            }else{
+                navDom.classList.remove('fixed-top');
+            }
+        })
+        //手风琴
+        const accItems = document.querySelectorAll('.accordion-item');
+        accItems.forEach(item=>{
+            const title = item.querySelector('.accordion-title');
+            title.addEventListener('click',()=>{
+                //关闭其他
+                accItems.forEach(i=>{
+                    if(i!==item) i.classList.remove('open');
+                })
+                item.classList.toggle('open');
+            })
+        })
+    </script>
+</body>
+</html>

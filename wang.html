@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>望诊辨鲜｜古法治鲜科普</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft Yahei", SimSun, sans-serif;
+        }
+        :root {
+            --main-green:#4A7C59;
+            --rice-white:#F8F5EF;
+            --tea-brown:#8C7864;
+            --light-orange:#F2A968;
+            --text:#333;
+        }
+        body {
+            background-color: var(--rice-white);
+            color: var(--text);
+            line-height: 1.7;
+        }
+        .nav-wrap {
+            width:100%;
+            background:#fff;
+            box-shadow:0 2px 8px rgba(0,0,0,0.08);
+            z-index:999;
+            transition:all 0.3s;
+        }
+        .nav-wrap.fixed-top {
+            position:fixed;
+            top:0;
+        }
+        .nav-container {
+            max-width:1200px;
+            margin:0 auto;
+            display:flex;
+            justify-content:center;
+            gap:2rem;
+            padding:1rem;
+        }
+        .nav-container a {
+            text-decoration:none;
+            color:var(--tea-brown);
+            font-size:16px;
+            padding:4px 8px;
+            border-radius:4px;
+            transition:0.3s;
+        }
+        .nav-container a:hover,.nav-container a.active {
+            background-color:var(--main-green);
+            color:#fff;
+        }
+        .page-title-area {
+            padding:3rem 1rem;
+            text-align:center;
+            background:#fff;
+        }
+        .page-title-area h1 {
+            color:var(--main-green);
+            margin-bottom:0.8rem;
+        }
+        .container {
+            max-width:1200px;
+            margin: 2.5rem auto;
+            padding:0 1rem;
+        }
+        .block-box {
+            background:#fff;
+            padding:2rem;
+            border-radius:12px;
+            margin-bottom:2rem;
+            box-shadow:0 2px 10px rgba(0,0,0,0.05);
+        }
+        .switch-btn-group button {
+            padding:7px 14px;
+            border:none;
+            border-radius:6px;
+            background:var(--main-green);
+            color:white;
+            cursor:pointer;
+            margin-right:8px;
+        }
+        .img-wrap {
+            margin:1rem 0;
+        }
+        .img-wrap img {
+            max-width:420px;
+            width:100%;
+            border-radius:8px;
+            transition:transform 0.3s;
+        }
+        .img-wrap img:hover {
+            transform:scale(1.03);
+        }
+        .tip-icon {
+            display:inline-block;
+            background:var(--light-orange);
+            color:#fff;
+            width:22px;height:22px;
+            border-radius:50%;
+            text-align:center;
+            font-size:14px;
+            cursor:help;
+            position:relative;
+        }
+        .tip-pop {
+            visibility:hidden;
+            position:absolute;
+            left:30px;
+            top:-8px;
+            width:280px;
+            background:#222;
+            color:#fff;
+            padding:10px;
+            border-radius:6px;
+            font-size:13px;
+            z-index:99;
+        }
+        .tip-icon:hover .tip-pop {
+            visibility:visible;
+        }
+        footer {
+            background-color:#333;
+            color:#ddd;
+            text-align:center;
+            padding:2rem 1rem;
+            margin-top:4rem;
+            font-size:14px;
+        }
+        @media(max-width:768px){
+            .nav-container {
+                gap:0.5rem;
+                flex-wrap:wrap;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="nav-wrap" id="nav">
+        <div class="nav-container">
+            <a href="index.html">首页</a>
+            <a href="wang.html" class="active">望诊辨鲜</a>
+            <a href="wen.html">闻诊辨鲜</a>
+            <a href="wen2.html">问诊科普</a>
+            <a href="qie.html">切诊辨鲜</a>
+            <a href="about.html">关于我们</a>
+        </div>
+    </div>
+
+    <div class="page-title-area">
+        <h1>望诊辨鲜｜观其形，辨其色</h1>
+        <p>中医望诊：依靠视觉观察果蔬颜色、表皮、叶片、斑点形态辨别新鲜度</p>
+    </div>
+
+    <div class="container">
+        <div class="block-box">
+            <h3>①绿叶蔬菜｜菠菜、油麦菜、生菜
+                <span class="tip-icon">i
+                    <span class="tip-pop">宿舍尽量选择叶片挺立青菜，保鲜周期更长，适配宿舍无专业冷藏环境【信源：权威科普机构】</span>
+                </span>
+            </h3>
+            <div class="switch-btn-group">
+                <button class="btn-fresh">新鲜状态</button>
+                <button class="btn-bad">不新鲜/变质状态</button>
+            </div>
+            <div class="img-wrap">
+                <img id="vegImg" src="https://picsum.photos/id/1080/550/320" alt="绿叶蔬菜">
+            </div>
+            <div id="vegText">
+                <p><strong>新鲜：</strong>叶片翠绿鲜亮、平整舒展富有光泽，黄叶枯叶虫洞较少【信源：农业农村部门资料】</p>
+            </div>
+        </div>
+
+        <div class="block-box">
+            <h3>②鲜果｜苹果、梨、橘子、香蕉</h3>
+            <div class="switch-btn-group">
+                <button class="fruit-fresh">新鲜状态</button>
+                <button class="fruit-bad">不新鲜/变质状态</button>
+            </div>
+            <div class="img-wrap">
+                <img id="fruitImg" src="https://picsum.photos/id/102/550/320" alt="鲜果">
+            </div>
+            <div id="fruitText">
+                <p><strong>新鲜：</strong>表皮光滑洁净，色泽自然均匀，果形饱满【信源：农业农村部门资料】</p>
+            </div>
+        </div>
+
+        <div class="block-box">
+            <h3>③时令蔬菜｜黄瓜、番茄</h3>
+            <div class="switch-btn-group">
+                <button class="cu-fresh">新鲜状态</button>
+                <button class="cu-bad">不新鲜/变质状态</button>
+            </div>
+            <div class="img-wrap">
+                <img id="cuImg" src="https://picsum.photos/id/292/550/320" alt="黄瓜番茄">
+            </div>
+            <div id="cuText">
+                <p><strong>黄瓜新鲜：</strong>嫩绿色，表皮刺粒挺立坚硬<br>
+                <strong>番茄新鲜：</strong>色泽红润均匀，表皮光亮，果实饱满【信源：农业农村部门资料】
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>课程作业｜科普资料来源：农业农村部门资料、食品科学教材、权威科普机构</p>
+        <p>© 2026 古法治鲜科普网页 | <a href="index.html" style="color:#88c999">返回首页</a></p>
+    </footer>
+
+    <script>
+        //导航置顶
+        const navDom = document.getElementById("nav");
+        window.addEventListener('scroll',()=>{
+            if(window.scrollY>120){
+                navDom.classList.add('fixed-top');
+            }else{
+                navDom.classList.remove('fixed-top');
+            }
+        })
+
+        //绿叶蔬菜切换
+        const vegImg = document.querySelector('#vegImg');
+        const vegText = document.querySelector('#vegText');
+        document.querySelector('.btn-fresh').addEventListener('click',()=>{
+            vegImg.src="https://picsum.photos/id/1080/550/320";
+            vegText.innerHTML=`<p><strong>新鲜：</strong>叶片翠绿鲜亮、平整舒展富有光泽，黄叶枯叶虫洞较少【信源：农业农村部门资料】</p>`
+        })
+        document.querySelector('.btn-bad').addEventListener('click',()=>{
+            vegImg.src="https://picsum.photos/id/1059/550/320";
+            vegText.innerHTML=`<p><strong>变质不新鲜：</strong>叶片暗沉发灰，边缘枯黄卷曲发蔫，出现腐烂斑点【信源：食品科学教材】</p>`
+        })
+
+        //鲜果切换
+        const fruitImg = document.querySelector('#fruitImg');
+        const fruitText = document.querySelector('#fruitText');
+        document.querySelector('.fruit-fresh').addEventListener('click',()=>{
+            fruitImg.src="https://picsum.photos/id/102/550/320";
+            fruitText.innerHTML=`<p><strong>新鲜：</strong>表皮光滑洁净，色泽自然均匀，果形饱满【信源：农业农村部门资料】</p>`
+        })
+        document.querySelector('.fruit-bad').addEventListener('click',()=>{
+            fruitImg.src="https://picsum.photos/id/1042/550/320";
+            fruitText.innerHTML=`<p><strong>变质不新鲜：</strong>果皮干瘪发皱，颜色暗沉不均，黑斑塌陷破损【信源：食品科学教材】</p>`
+        })
+
+        //黄瓜番茄切换
+        const cuImg = document.querySelector('#cuImg');
+        const cuText = document.querySelector('#cuText');
+        document.querySelector('.cu-fresh').addEventListener('click',()=>{
+            cuImg.src="https://picsum.photos/id/292/550/320";
+            cuText.innerHTML=`<p><strong>黄瓜新鲜：</strong>嫩绿色，表皮刺粒挺立坚硬<br><strong>番茄新鲜：</strong>色泽红润均匀，表皮光亮，果实饱满【信源：农业农村部门资料】</p>`
+        })
+        document.querySelector('.cu-bad').addEventListener('click',()=>{
+            cuImg.src="https://picsum.photos/id/1078/550/320";
+            cuText.innerHTML=`<p><strong>黄瓜变质：</strong>发黄，表皮变软光滑，干瘪空心<br><strong>番茄变质：</strong>表皮褶皱，局部发黑，果实软烂【信源：食品科学教材】</p>`
+        })
+    </script>
+</body>
+</html>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>问诊科普｜古法治鲜科普</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft Yahei", SimSun, sans-serif;
+        }
+        :root {
+            --main-green:#4A7C59;
+            --rice-white:#F8F5EF;
+            --tea-brown:#8C7864;
+            --light-orange:#F2A968;
+            --text:#333;
+        }
+        body {
+            background-color: var(--rice-white);
+            color: var(--text);
+            line-height: 1.7;
+        }
+        .nav-wrap {
+            width:100%;
+            background:#fff;
+            box-shadow:0 2px 8px rgba(0,0,0,0.08);
+            z-index:999;
+            transition:all 0.3s;
+        }
+        .nav-wrap.fixed-top {
+            position:fixed;
+            top:0;
+        }
+        .nav-container {
+            max-width:1200px;
+            margin:0 auto;
+            display:flex;
+            justify-content:center;
+            gap:2rem;
+            padding:1rem;
+        }
+        .nav-container a {
+            text-decoration:none;
+            color:var(--tea-brown);
+            font-size:16px;
+            padding:4px 8px;
+            border-radius:4px;
+            transition:0.3s;
+        }
+        .nav-container a:hover,.nav-container a.active {
+            background-color:var(--main-green);
+            color:#fff;
+        }
+        .page-title-area {
+            padding:3rem 1rem;
+            text-align:center;
+            background:#fff;
+        }
+        .page-title-area h1 {
+            color:var(--main-green);
+            margin-bottom:0.8rem;
+        }
+        .container {
+            max-width:1200px;
+            margin: 2.5rem auto;
+            padding:0 1rem;
+        }
+        .block-box {
+            background:#fff;
+            padding:2rem;
+            border-radius:12px;
+            margin-bottom:2rem;
+            box-shadow:0 2px 10px rgba(0,0,0,0.05);
+        }
+        /*问答折叠*/
+        .qna-item {
+            background:#fff;
+            margin-bottom:12px;
+            border-radius:8px;
+            border:1px solid #eee;
+        }
+        .qna-question {
+            padding:1rem 1.3rem;
+            cursor:pointer;
+            font-weight:bold;
+            color:var(--tea-brown);
+        }
+        .qna-answer-wrap {
+            max-height:0;
+            overflow:hidden;
+            transition:max-height 0.4s ease;
+        }
+        .qna-answer {
+            padding:0 1.3rem 1rem;
+        }
+        .qna-item.open .qna-answer-wrap {
+            max-height:500px;
+        }
+        footer {
+            background-color:#333;
+            color:#ddd;
+            text-align:center;
+            padding:2rem 1rem;
+            margin-top:4rem;
+            font-size:14px;
+        }
+        @media(max-width:768px){
+            .nav-container {
+                gap:0.5rem;
+                flex-wrap:wrap;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="nav-wrap" id="nav">
+        <div class="nav-container">
+            <a href="index.html">首页</a>
+            <a href="wang.html">望诊辨鲜</a>
+            <a href="wen.html">闻诊辨鲜</a>
+            <a href="wen2.html" class="active">问诊科普</a>
+            <a href="qie.html">切诊辨鲜</a>
+            <a href="about.html">关于我们</a>
+        </div>
+    </div>
+
+    <div class="page-title-area">
+        <h1>问诊科普｜知常识，问信息，避误区</h1>
+        <p>向外问摊主获取食材信息 + 向内自我常识自查，和望闻切感官判断形成完整闭环</p>
+    </div>
+
+    <div class="container">
+        <div class="block-box">
+            <h3>✅向外问信息｜采购必问技巧</h3>
+            <ul style="padding-left:1.5rem;margin-top:1rem;">
+                <li>向摊主询问果蔬采摘时间、进货时间、保鲜周期</li>
+                <li>优先选购当日采摘、当日上新果蔬，一般情况下新鲜度营养表现更好【信源：农业农村部门资料】</li>
+            </ul>
+        </div>
+
+        <div class="block-box">
+            <h3>🔍向内问常识｜大学生自查清单（点击问题展开答案）</h3>
+            <div class="qna-item">
+                <div class="qna-question">Q1：颜色越鲜艳的果蔬，越新鲜优质吗？</div>
+                <div class="qna-answer-wrap">
+                    <div class="qna-answer">
+                        并非如此。催熟果蔬的风味与营养可能与自然成熟存在差异，选购时建议结合香气与手感判断【信源：权威科普机构】。
+                    </div>
+                </div>
+            </div>
+            <div class="qna-item">
+                <div class="qna-question">Q2：带虫眼的蔬菜就是纯天然、无农药的健康蔬菜？</div>
+                <div class="qna-answer-wrap">
+                    <div class="qna-answer">
+                        不可以直接等同。虫眼仅代表蔬菜曾遭受虫害，被虫啃食后的蔬菜伤口容易滋生细菌、霉菌，保鲜周期可能缩短，更易变质腐烂，选购时需要多加留意【信源：食品科学教材】【存疑：部分民间观点认为虫眼代表农药少，但农业科普不支持该简单判断逻辑】。
+                    </div>
+                </div>
+            </div>
+            <div class="qna-item">
+                <div class="qna-question">Q3：果蔬放进冰箱就不会变质，可以长期存放？</div>
+                <div class="qna-answer-wrap">
+                    <div class="qna-answer">
+                        不成立。果蔬有不同的耐低温属性，香蕉、芒果、番茄、红薯等果蔬低温环境下可能出现冻伤、变质；绿叶蔬菜冷藏超过3天，营养成分有可能出现较明显流失，宿舍场景建议按需存放【信源：食品科学教材】。
+                    </div>
+                </div>
+            </div>
+            <div class="qna-item">
+                <div class="qna-question">Q4：采摘存放时间越长，果蔬营养价值越低？</div>
+                <div class="qna-answer-wrap">
+                    <div class="qna-answer">
+                        一般情况下成立。果蔬采摘后会持续呼吸消耗自身水分与营养，存放越久，新鲜度有可能下降、营养存在流失风险，建议大学生少量多次采购【信源：农业农村部门资料】。
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="block-box">
+            <h3>🏠宿舍储存小常识</h3>
+            <p>宿舍储存条件简陋，没有专业保鲜设备。区分常温存放与冰箱冷藏，不要一次性大量采购，少量多次购买，减少腐烂浪费【信源：权威科普机构】。</p>
+            <ul style="padding-left:1.5rem;margin-top:0.8rem;">
+                <li>适合常温：香蕉、芒果、红薯、番茄，低温会冻伤变质</li>
+                <li>适合短期冷藏：各类绿叶菜，尽量3天内吃完</li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        <p>课程作业｜科普资料来源：农业农村部门资料、食品科学教材、权威科普机构</p>
+        <p>© 2026 古法治鲜科普网页 | <a href="index.html" style="color:#88c999">返回首页</a></p>
+    </footer>
+
+    <script>
+        //导航置顶
+        const navDom = document.getElementById("nav");
+        window.addEventListener('scroll',()=>{
+            if(window.scrollY>120){
+                navDom.classList.add('fixed-top');
+            }else{
+                navDom.classList.remove('fixed-top');
+            }
+        })
+        //问答折叠
+        const qnaList = document.querySelectorAll('.qna-item');
+        qnaList.forEach(q=>{
+            const qTitle = q.querySelector('.qna-question');
+            qTitle.addEventListener('click',()=>{
+                qnaList.forEach(other=>{
+                    if(other!==q) other.classList.remove('open');
+                })
+                q.classList.toggle('open');
+            })
+        })
+    </script>
+</body>
+</html>
